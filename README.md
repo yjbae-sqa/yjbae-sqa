@@ -112,7 +112,7 @@ Quality Engineering을 기반으로 Software Engineering, Automation, AI/LLM, CI
 ![Database](https://img.shields.io/badge/Database-16A34A?style=for-the-badge&logoColor=white)
 [![SQL](https://skills.syvixor.com/api/icons?i=sql)](https://namu.wiki/w/SQL)
 [![Android](https://skills.syvixor.com/api/icons?i=android)](https://www.android.com/)
-[![Web](https://go-skill-icons.vercel.app/api/icons?i=chrome)](https://namu.wiki/w/Chrome)
+<a href="https://developer.mozilla.org/en-US/docs/Web"><img src="./assets/icons/chrome.svg" alt="Web" width="48" height="48" /></a>
 [![AWS](https://skills.syvixor.com/api/icons?i=amazonwebservices)](https://aws.amazon.com/ko/)
 
 ### Collaboration
@@ -127,7 +127,9 @@ Quality Engineering을 기반으로 Software Engineering, Automation, AI/LLM, CI
 
 ### Code Quality
 
-[![SonarQube](https://go-skill-icons.vercel.app/api/icons?i=sonarqube)](https://www.sonarsource.com/products/sonarqube/)
+<a href="https://www.sonarsource.com/products/sonarqube/">
+  <img src="./assets/icons/sonarqube.svg" alt="SonarQube" width="48" height="48" />
+</a>
 
 ---
 
