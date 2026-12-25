@@ -108,8 +108,8 @@ Quality Engineering을 기반으로 Software Engineering, Automation, AI/LLM, CI
 
 ### API, Data & Platform
 
-![REST API](https://img.shields.io/badge/REST_API-2563EB?style=for-the-badge&logoColor=white)
-![Database](https://img.shields.io/badge/Database-16A34A?style=for-the-badge&logoColor=white)
+<a href="https://developer.mozilla.org/en-US/docs/Glossary/REST"><img src="./assets/icons/rest-api.svg" alt="REST API" width="48" height="48" /></a>
+<a href="https://en.wikipedia.org/wiki/Database"><img src="./assets/icons/database.svg" alt="Database" width="48" height="48" /></a>
 [![SQL](https://skills.syvixor.com/api/icons?i=sql)](https://namu.wiki/w/SQL)
 [![Android](https://skills.syvixor.com/api/icons?i=android)](https://www.android.com/)
 <a href="https://developer.mozilla.org/en-US/docs/Web"><img src="./assets/icons/chrome.svg" alt="Web" width="48" height="48" /></a>
