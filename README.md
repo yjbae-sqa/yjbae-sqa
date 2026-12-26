@@ -72,7 +72,7 @@ Quality Engineering을 기반으로 Software Engineering, Automation, AI/LLM, CI
 [![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)](https://www.selenium.dev/)
 [![Appium](https://img.shields.io/badge/Appium-EE376D?style=flat-square&logo=appium&logoColor=white)](https://appium.io/)
 [![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)](https://playwright.dev/)
-[![TestNG](https://img.shields.io/badge/TestNG-FF6C37?style=flat-square)](https://testng.org/)
+[![TestNG](https://img.shields.io/badge/TestNG-2F80ED?style=flat-square)](https://testng.org/)
 [![Katalon](https://img.shields.io/badge/Katalon-13B4B5?style=flat-square)](https://katalon.com/)
 
 **API & Quality**
@@ -91,10 +91,10 @@ Quality Engineering을 기반으로 Software Engineering, Automation, AI/LLM, CI
 
 **AI Tools**
 
-[![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)](https://cursor.com/)
 [![Codex](https://img.shields.io/badge/Codex-412991?style=flat-square)](https://openai.com/codex/)
 [![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/)
 [![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)](https://gemini.google.com/)
+[![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)](https://cursor.com/)
 
 **Collaboration**
 
