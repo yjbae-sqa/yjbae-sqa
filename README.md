@@ -28,7 +28,7 @@ Quality Engineering을 기반으로 Software Engineering, Automation, AI/LLM, CI
 
 ## 🚀 주요 경험
 
-* 소프트웨어 서비스·솔루션 개발 및 운영·유지보수·고도화
+* 소프트웨어 서비스와 솔루션 개발 및 운영과 유지보수 그리고 고도화
 * 릴리즈 영향도를 기준으로 Selenium·Appium 기반 테스트 자동화 범위를 정의하고 개발 및 운영
 * AI/LLM을 활용한 반복 업무 및 평가/검증 자동화 기능 구현
 * API/서비스 흐름 분석과 Docker 기반 개발/테스트 실행 환경 구성
