@@ -6,7 +6,7 @@
 
 7년간 소프트웨어 개발 경험을 바탕으로 테스트 자동화 구축, 서비스 품질 개선, CI/CD 및 운영 안정화 업무를 수행해 온 Quality Engineer입니다.
 
-Unity 기반 클라이언트(Front-end) 개발로 커리어를 시작해 서비스·솔루션 개발, 운영·유지보수·고도화를 수행했으며, 이후 테스트 자동화, API 검증, CI/CD, Docker 기반 환경, Release Quality Gate 영역으로 경험을 확장해왔습니다.
+Unity 기반 클라이언트(Front-end) 개발로 커리어를 시작해 서비스 및 솔루션 개발, 운영과 유지보수 그리고 고도화를 수행했으며, 이후 테스트 자동화, API 검증, CI/CD, Docker 기반 환경, Release Quality Gate 영역으로 경험을 확장해왔습니다.
 
 서비스 구조와 API 흐름을 분석하고, 비즈니스 중요도와 기술 리스크를 기준으로 우선순위를 정의해 기능을 구현하고 자동화를 설계합니다. 또한 문제를 단순히 수정하는 데 그치지 않고, 코드, 자동화, CI/CD, 운영 프로세스를 통해 재발을 예방하는 구조를 만드는 데 강점이 있습니다.
 
@@ -56,80 +56,53 @@ Quality Engineering을 기반으로 Software Engineering, Automation, AI/LLM, CI
 
 ---
 
-## 📂 Featured Projects
-
-### 🤖 Automation Strategy & Framework 
-— 25개국 대상 핵심 시나리오 자동화, 수동 테스트 30% 절감
-
-### 🚀 CI/CD & Release Strategy 
-— 자동화 테스트와 Coverage를 배포 전 검증 절차에 연계
-
-### 🧠 AI / LLM Automation
-— LLM 응답 평가 기준 및 데이터 파이프라인 설계
-
-### 📊 Quality Metrics Dashboard
-— 품질 지표를 시각화해 배포 의사결정 시간 약 20분 단축
-
----
-
 ## 💻 Tech Stack
 
-### Languages
+**Languages**
 
-[![Java](https://skillicons.dev/icons?i=java)](https://www.java.com/)
-[![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/)
-[![JavaScript](https://skillicons.dev/icons?i=js)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![TypeScript](https://skillicons.dev/icons?i=ts)](https://www.typescriptlang.org/)
-[![CSharp](https://skillicons.dev/icons?i=cs)](https://learn.microsoft.com/ko-kr/dotnet/csharp/)
-[![Groovy](https://skills.syvixor.com/api/icons?i=groovy)](https://groovy-lang.org/)
+[![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)](https://www.java.com/)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Groovy](https://img.shields.io/badge/Groovy-4298B8?style=flat-square&logo=apachegroovy&logoColor=white)](https://groovy-lang.org/)
+[![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
 
-### Automation
+**Test Automation**
 
-[![Playwright](https://skills.syvixor.com/api/icons?perline=15\&i=playwright)](https://github.com/microsoft/playwright)
-[![Selenium](https://skillicons.dev/icons?i=selenium)](https://www.selenium.dev/)
-[![Appium](https://skills-icons.vercel.app/api/icons?i=appium)](https://appium.io/docs/en/latest/)
-[![Postman](https://skills.syvixor.com/api/icons?i=postman)](https://www.postman.com/)
+[![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)](https://www.selenium.dev/)
+[![Appium](https://img.shields.io/badge/Appium-EE376D?style=flat-square&logo=appium&logoColor=white)](https://appium.io/)
+[![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)](https://playwright.dev/)
+[![TestNG](https://img.shields.io/badge/TestNG-FF6C37?style=flat-square)](https://testng.org/)
+[![Katalon](https://img.shields.io/badge/Katalon-13B4B5?style=flat-square)](https://katalon.com/)
 
-### CI/CD & Operations
+**API & Quality**
 
-[![Docker](https://skills.syvixor.com/api/icons?i=docker)](https://www.docker.com/)
-[![Jenkins](https://skills.syvixor.com/api/icons?i=jenkins)](https://www.jenkins.io/)
-[![ArgoCD](https://skills.syvixor.com/api/icons?i=argocd)](https://argo-cd.readthedocs.io/en/stable/)
-[![GitHub Actions](https://skills.syvixor.com/api/icons?i=githubactions)](https://github.com/features/actions)
-[![Git](https://skills.syvixor.com/api/icons?perline=15\&i=git)](https://git-scm.com/)
-[![Linux](https://skillicons.dev/icons?i=linux)](https://www.linux.org/)
+[![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)](https://www.postman.com/)
+[![Newman](https://img.shields.io/badge/Newman-FF6C37?style=flat-square)](https://github.com/postmanlabs/newman)
+[![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqubeserver&logoColor=white)](https://www.sonarsource.com/products/sonarqube/)
 
-### AI Tools
+**CI/CD & Operations**
 
-[![Cursor](https://skills.syvixor.com/api/icons?perline=15\&i=cursor)](https://cursor.com/)
-[![Gemini](https://skills.syvixor.com/api/icons?perline=15\&i=geminicli)](https://geminicli.com/)
-[![Codex](https://skills.syvixor.com/api/icons?perline=15\&i=codex)](https://openai.com/ko-KR/codex/)
-[![Claude](https://skills.syvixor.com/api/icons?perline=15\&i=claudeai)](https://code.claude.com/docs/ko/overview)
+[![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)](https://www.jenkins.io/)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)](https://github.com/features/actions)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
+[![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white)](https://argo-cd.readthedocs.io/)
+[![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/)
 
-### API, Data & Platform
+**AI Tools**
 
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/REST"><img src="./assets/icons/rest-api.svg" alt="REST API" width="48" height="48" /></a>
-<a href="https://en.wikipedia.org/wiki/Database"><img src="./assets/icons/database.svg" alt="Database" width="48" height="48" /></a>
-[![SQL](https://skills.syvixor.com/api/icons?i=sql)](https://namu.wiki/w/SQL)
-[![Android](https://skills.syvixor.com/api/icons?i=android)](https://www.android.com/)
-<a href="https://developer.mozilla.org/en-US/docs/Web"><img src="./assets/icons/chrome.svg" alt="Web" width="48" height="48" /></a>
-[![AWS](https://skills.syvixor.com/api/icons?i=amazonwebservices)](https://aws.amazon.com/ko/)
+[![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)](https://cursor.com/)
+[![Codex](https://img.shields.io/badge/Codex-412991?style=flat-square)](https://openai.com/codex/)
+[![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/)
+[![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)](https://gemini.google.com/)
 
-### Collaboration
+**Collaboration**
 
-[![Jira](https://skills.syvixor.com/api/icons?i=jira)](https://www.atlassian.com/software/jira)
-[![Confluence](https://skills.syvixor.com/api/icons?i=confluence)](https://www.atlassian.com/ko/software/confluence)
-[![Slack](https://skills.syvixor.com/api/icons?i=slack)](https://slack.com/)
-[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/)
-[![GitLab](https://skillicons.dev/icons?i=gitlab)](https://gitlab.com/)
-[![Bitbucket](https://skillicons.dev/icons?i=bitbucket)](https://bitbucket.org/)
-[![Figma](https://skills.syvixor.com/api/icons?i=figma)](https://www.figma.com/ko-kr/?context=localeChange)
-
-### Code Quality
-
-<a href="https://www.sonarsource.com/products/sonarqube/">
-  <img src="./assets/icons/sonarqube.svg" alt="SonarQube" width="48" height="48" />
-</a>
+[![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)](https://www.atlassian.com/software/jira)
+[![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white)](https://www.atlassian.com/software/confluence)
+[![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=flat-square&logo=bitbucket&logoColor=white)](https://bitbucket.org/)
+[![Slack](https://img.shields.io/badge/Slack-4A154B?style=flat-square)](https://slack.com/)
+[![Figma](https://img.shields.io/badge/Figma-F06292?style=flat-square&logo=figma&logoColor=white)](https://www.figma.com/)
 
 ---
 
